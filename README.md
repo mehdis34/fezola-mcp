@@ -10,11 +10,11 @@
 </p>
 
 <p align="center">
-  <a href="https://app.fezola.com/en/lp/multiple-mailboxes?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp&utm_content=readme-start-free"><b>Start free</b></a> ·
-  <a href="https://app.fezola.com?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp">Website</a> ·
-  <a href="https://app.fezola.com/en/docs?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp">Documentation</a> ·
+  <a href="https://fezola.com/en/lp/multiple-mailboxes?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp&utm_content=readme-start-free"><b>Start free</b></a> ·
+  <a href="https://fezola.com?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp">Website</a> ·
+  <a href="https://fezola.com/en/docs?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp">Documentation</a> ·
   <a href="https://youtu.be/NPiCLqNoL_0">Demo video</a> ·
-  <a href="https://app.fezola.com/en/pricing?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp">Pricing</a>
+  <a href="https://fezola.com/en/pricing?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp">Pricing</a>
 </p>
 
 <p align="center">
@@ -50,7 +50,7 @@ Looking for an **IMAP MCP server** without running one yourself? Add your IMAP h
 | **Authentication** | OAuth 2.1 with PKCE and dynamic client registration. You sign in to Fezola and approve the assistant on a consent screen. No API key to copy. |
 | **Registry** | Official MCP Registry: `com.fezola.app/fezola` |
 
-First [create a free account](https://app.fezola.com/en/lp/multiple-mailboxes?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp&utm_content=readme-connect) and add your mailboxes and chats. Then add the connector to your client:
+First [create a free account](https://fezola.com/en/lp/multiple-mailboxes?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp&utm_content=readme-connect) and add your mailboxes and chats. Then add the connector to your client:
 
 ### Claude (claude.ai, Desktop, mobile)
 
@@ -151,15 +151,15 @@ In beta: Meta Ads and custom MCP servers (any remote MCP server you add yourself
 
 ## Guides
 
-- [Multiple Gmail accounts in Claude](https://app.fezola.com/en/guides/multiple-gmail-accounts-in-claude?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp)
-- [All your inboxes in Claude](https://app.fezola.com/en/guides/all-your-inboxes-in-claude?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp)
-- [IMAP MCP server](https://app.fezola.com/en/guides/imap-mcp-server?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp)
-- [Outlook.com and Hotmail in Claude and ChatGPT](https://app.fezola.com/en/blog/outlook-hotmail-claude-chatgpt?utm_source=github&utm_medium=readme&utm_campaign=outlook)
-- [iCloud Mail in Claude](https://app.fezola.com/en/guides/icloud-mail-in-claude?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp)
-- [Yahoo Mail in Claude and ChatGPT](https://app.fezola.com/en/guides/yahoo-mail-in-claude-and-chatgpt?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp)
-- [Google Chat in Claude and ChatGPT](https://app.fezola.com/en/guides/google-chat-in-claude-and-chatgpt?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp)
-- [Telegram in Claude and ChatGPT](https://app.fezola.com/en/guides/telegram-in-claude-and-chatgpt?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp)
-- [Is it safe to connect your email to AI?](https://app.fezola.com/en/guides/is-it-safe-to-connect-email-to-ai?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp)
+- [Multiple Gmail accounts in Claude](https://fezola.com/en/guides/multiple-gmail-accounts-in-claude?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp)
+- [All your inboxes in Claude](https://fezola.com/en/guides/all-your-inboxes-in-claude?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp)
+- [IMAP MCP server](https://fezola.com/en/guides/imap-mcp-server?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp)
+- [Outlook.com and Hotmail in Claude and ChatGPT](https://fezola.com/en/blog/outlook-hotmail-claude-chatgpt?utm_source=github&utm_medium=readme&utm_campaign=outlook)
+- [iCloud Mail in Claude](https://fezola.com/en/guides/icloud-mail-in-claude?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp)
+- [Yahoo Mail in Claude and ChatGPT](https://fezola.com/en/guides/yahoo-mail-in-claude-and-chatgpt?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp)
+- [Google Chat in Claude and ChatGPT](https://fezola.com/en/guides/google-chat-in-claude-and-chatgpt?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp)
+- [Telegram in Claude and ChatGPT](https://fezola.com/en/guides/telegram-in-claude-and-chatgpt?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp)
+- [Is it safe to connect your email to AI?](https://fezola.com/en/guides/is-it-safe-to-connect-email-to-ai?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp)
 
 ## Security and privacy
 
@@ -167,12 +167,13 @@ In beta: Meta Ads and custom MCP servers (any remote MCP server you add yourself
 - Mailbox passwords and OAuth tokens are encrypted at rest and never leave the server.
 - Each access token only sees the accounts of the user who approved it. You can revoke any assistant at any time.
 - Google Chat and Telegram: the assistant reads, and sends a message or a reply only when you ask (you confirm each send in the assistant). Sending can be switched off per account in Sources to stay read-only. Telegram sends text only, in conversations the account already has.
-- Full details: [privacy policy](https://app.fezola.com/en/privacy?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp). Vulnerability reports: [security.txt](https://app.fezola.com/.well-known/security.txt).
+- Full details: [privacy policy](https://fezola.com/en/privacy?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp). Vulnerability reports: [security.txt](https://fezola.com/.well-known/security.txt).
 
 ## Plans
 
-- **Free**: 2 sources.
-- **Pro**: unlimited sources, 9 EUR or USD per month or 90 per year, 7-day free trial.
+- **Pro trial**: every new account gets Pro free for 14 days, no card needed.
+- **Free**: unlimited sources, 20 tool calls a day (reset at midnight, Paris time).
+- **Pro**: no call limit, 9 EUR or USD per month or 90 per year.
 
 ## Screenshots
 
