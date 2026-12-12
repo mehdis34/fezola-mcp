@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>One MCP connector for every account you own, across tools, with one shared Memory for all your assistants.</b><br>
-  Gmail, Outlook.com, iCloud, OVH, IONOS, Gandi or any IMAP mailbox, Google Chat, Telegram, Google Calendar, Notion, Search Console, Bing Webmaster Tools, GitHub, Cloudflare, PostHog, DataForSEO, Brevo, ElevenLabs, Zernio, Aircall, Atlassian, Linear and three ad platforms (Google Ads, Microsoft Advertising, OpenAI Ads), several accounts per tool, in Claude (and ChatGPT on Business plans), Cursor, VS Code and any MCP client.
+  Gmail, Outlook.com, iCloud, OVH, IONOS, Gandi or any IMAP mailbox, Google Chat, Telegram, Google Calendar, Notion, Search Console, Bing Webmaster Tools, GitHub, Cloudflare, PostHog, DataForSEO, Brevo, ElevenLabs, Zernio, Aircall, Atlassian, Linear and three ad platforms (Google Ads, Microsoft Advertising, OpenAI Ads), several accounts per tool, in Claude, ChatGPT, Cursor, VS Code and any MCP client.
 </p>
 
 <p align="center">
@@ -58,7 +58,9 @@ Use the **Add to Claude** button above (it opens the form already filled in), or
 
 ### ChatGPT
 
-In ChatGPT, open Settings > Apps & Connectors > Advanced settings and turn on **Developer mode**. Back in Apps & Connectors, click **Create**, name it `Fezola`, paste `https://api.fezola.com/mcp` and choose **OAuth**. Paid plans only (Plus, Pro, Business), on chatgpt.com.
+Open the [Fezola plugin page](https://chatgpt.com/plugins/plugin_asdk_app_6af19a1f74e081918140622fb847490c?utm_source=github&utm_medium=readme&utm_campaign=chatgpt-plugin) and click **Install plugin**, then sign in to Fezola. That is all.
+
+Prefer a manual setup? In ChatGPT, open Settings > Apps & Connectors > Advanced settings and turn on **Developer mode**. Back in Apps & Connectors, click **Create**, name it `Fezola`, paste `https://api.fezola.com/mcp` and choose **OAuth**.
 
 ### Perplexity
 
@@ -171,8 +173,7 @@ In beta: Meta Ads and custom MCP servers (any remote MCP server you add yourself
 
 ## Plans
 
-- **Pro trial**: every new account gets Pro free for 14 days, no card needed.
-- **Free**: unlimited sources, 50 tool calls a day (reset at midnight, Paris time).
+- **Free**: unlimited sources, all your accounts in one connector.
 - **Pro**: no call limit, 9 EUR or USD per month or 90 per year.
 
 ## Screenshots
