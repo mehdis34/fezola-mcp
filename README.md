@@ -172,7 +172,7 @@ In beta: Meta Ads and custom MCP servers (any remote MCP server you add yourself
 ## Plans
 
 - **Pro trial**: every new account gets Pro free for 14 days, no card needed.
-- **Free**: unlimited sources, 20 tool calls a day (reset at midnight, Paris time).
+- **Free**: unlimited sources, 50 tool calls a day (reset at midnight, Paris time).
 - **Pro**: no call limit, 9 EUR or USD per month or 90 per year.
 
 ## Screenshots
