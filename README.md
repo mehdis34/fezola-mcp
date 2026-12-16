@@ -2,11 +2,11 @@
   <img src="assets/logo.png" alt="Fezola" width="96" height="96">
 </p>
 
-<h1 align="center">Fezola: multi-account MCP server for email, chat, calendar, ad platforms and Notion</h1>
+<h1 align="center">Fezola: any mailbox in Claude and ChatGPT, a multi-account email MCP server</h1>
 
 <p align="center">
-  <b>One MCP connector for every account you own, across tools, with one shared Memory for all your assistants.</b><br>
-  Gmail, Outlook.com, iCloud, OVH, IONOS, Gandi or any IMAP mailbox, Google Chat, Telegram, Google Calendar, Notion, Search Console, Bing Webmaster Tools, GitHub, Cloudflare, PostHog, DataForSEO, Brevo, ElevenLabs, Zernio, Aircall, Atlassian, Linear and three ad platforms (Google Ads, Microsoft Advertising, OpenAI Ads), several accounts per tool, in Claude, ChatGPT, Cursor, VS Code and any MCP client.
+  <b>All your mailboxes in Claude and ChatGPT: OVH, IONOS, Yahoo, iCloud, Outlook, Gmail or any IMAP server, several accounts at once, replies saved as drafts.</b><br>
+  One connector for every account you own, with one shared Memory for all your assistants. Beyond mail: Google Chat, Telegram, Google Calendar, Notion, Search Console, Bing Webmaster Tools, GitHub, Cloudflare, PostHog, DataForSEO, Brevo, ElevenLabs, Zernio, Aircall, Atlassian, Linear and three ad platforms (Google Ads, Microsoft Advertising, OpenAI Ads), several accounts per tool, in Claude, ChatGPT, Cursor, VS Code and any MCP client.
 </p>
 
 <p align="center">
@@ -29,7 +29,7 @@
 
 ---
 
-Most people have more than one inbox: a personal Gmail, a work address, a custom domain on iCloud, OVH, IONOS, Gandi or Fastmail, a Google Chat, a Telegram, two Google Calendars, several ad accounts (Google Ads, Microsoft Advertising, OpenAI Ads), a couple of Notion workspaces. Fezola is a **hosted remote MCP server** (email over IMAP, plus Gmail OAuth, Outlook.com, Google Chat, Telegram, Google Calendar, Google Ads, Microsoft Advertising, OpenAI Ads, Google Search Console, Notion, Cloudflare, PostHog, DataForSEO, Brevo, ElevenLabs, Zernio, Aircall, Atlassian and Linear) that puts all of them behind a single connector, so Claude, ChatGPT or any MCP client can answer "what needs my reply today?" across everything. Drafts land in the inbox that got the mail.
+Most people have more than one inbox, and many are not Gmail: a work address at OVH, IONOS, Gandi or GoDaddy, a Yahoo, AOL or iCloud account, an Outlook.com or Hotmail, a mailbox on Fastmail, Zoho or any IMAP host. Most also have a Google Chat, a Telegram, two Google Calendars, several ad accounts (Google Ads, Microsoft Advertising, OpenAI Ads), a couple of Notion workspaces. Fezola is a **hosted remote MCP server** (email over IMAP, plus Gmail OAuth, Outlook.com, Google Chat, Telegram, Google Calendar, Google Ads, Microsoft Advertising, OpenAI Ads, Google Search Console, Notion, Cloudflare, PostHog, DataForSEO, Brevo, ElevenLabs, Zernio, Aircall, Atlassian and Linear) that puts all of them behind a single connector, so Claude, ChatGPT or any MCP client can answer "what needs my reply today?" across everything. Drafts land in the inbox that got the mail.
 
 Looking for an **IMAP MCP server** without running one yourself? Add your IMAP host and password (an app password for iCloud or Gmail) once on [fezola.com](https://fezola.com), then connect `https://api.fezola.com/mcp` with OAuth: no Docker, no local process, no credentials in your MCP client config.
 
@@ -58,7 +58,7 @@ Use the **Add to Claude** button above (it opens the form already filled in), or
 
 ### ChatGPT
 
-Open the [Fezola plugin page](https://chatgpt.com/plugins/plugin_asdk_app_6af19a1f74e081918140622fb847490c?utm_source=github&utm_medium=readme&utm_campaign=chatgpt-plugin) and click **Install plugin**, then sign in to Fezola. That is all.
+Open the [Fezola plugin page](https://chatgpt.com/plugins/plugin_asdk_app_6af19a1f74e081918140622fb847490c?utm_source=github&utm_medium=readme&utm_campaign=chatgpt-plugin) and click **Install plugin**, then sign in to Fezola. That is all. The plugin works on the Free, Go, Plus and Pro plans; on Business, Enterprise and Edu, the workspace admin decides.
 
 Prefer a manual setup? In ChatGPT, open Settings > Apps & Connectors > Advanced settings and turn on **Developer mode**. Back in Apps & Connectors, click **Create**, name it `Fezola`, paste `https://api.fezola.com/mcp` and choose **OAuth**.
 
@@ -174,7 +174,7 @@ In beta: Meta Ads and custom MCP servers (any remote MCP server you add yourself
 ## Plans
 
 - **Free**: unlimited sources, all your accounts in one connector.
-- **Pro**: no call limit, 9 EUR or USD per month or 90 per year.
+- **Pro**: 9 EUR or USD per month, or 90 per year.
 
 ## Screenshots
 
