@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>All your mailboxes in Claude and ChatGPT: OVH, IONOS, Yahoo, iCloud, Outlook, Gmail or any IMAP server, several accounts at once, replies saved as drafts.</b><br>
-  One connector for every account you own, with one shared Memory for all your assistants. Beyond mail: Google Chat, Telegram, Google Calendar, Notion, Search Console, Bing Webmaster Tools, GitHub, Cloudflare, PostHog, DataForSEO, Brevo, ElevenLabs, Zernio, Aircall, Atlassian, Linear and three ad platforms (Google Ads, Microsoft Advertising, OpenAI Ads), several accounts per tool, in Claude, ChatGPT, Cursor, VS Code and any MCP client.
+  One connector for every account you own, with one shared Memory for all your assistants. Beyond mail: Slack, Google Chat, Telegram, WhatsApp Business, Google Calendar, Google Drive, Notion, HubSpot, Stripe, Aircall, GitHub, Search Console, three ad platforms (Google Ads, Microsoft Advertising, OpenAI Ads) and [more connectors](https://fezola.com/en/connectors?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp), several accounts per tool, in Claude, ChatGPT, Cursor, VS Code and any MCP client.
 </p>
 
 <p align="center">
@@ -29,7 +29,7 @@
 
 ---
 
-Most people have more than one inbox, and many are not Gmail: a work address at OVH, IONOS, Gandi or GoDaddy, a Yahoo, AOL or iCloud account, an Outlook.com or Hotmail, a mailbox on Fastmail, Zoho or any IMAP host. Most also have a Google Chat, a Telegram, two Google Calendars, several ad accounts (Google Ads, Microsoft Advertising, OpenAI Ads), a couple of Notion workspaces. Fezola is a **hosted remote MCP server** (email over IMAP, plus Gmail OAuth, Outlook.com, Google Chat, Telegram, Google Calendar, Google Ads, Microsoft Advertising, OpenAI Ads, Google Search Console, Notion, Cloudflare, PostHog, DataForSEO, Brevo, ElevenLabs, Zernio, Aircall, Atlassian and Linear) that puts all of them behind a single connector, so Claude, ChatGPT or any MCP client can answer "what needs my reply today?" across everything. Drafts land in the inbox that got the mail.
+Most people have more than one inbox, and many are not Gmail: a work address at OVH, IONOS, Gandi or GoDaddy, a Yahoo, AOL or iCloud account, an Outlook.com or Hotmail, a mailbox on Fastmail, Zoho or any IMAP host. Most also have a Google Chat, a Telegram, two Google Calendars, several ad accounts (Google Ads, Microsoft Advertising, OpenAI Ads), a couple of Notion workspaces. Fezola is a **hosted remote MCP server** (email over IMAP, plus Gmail OAuth, Outlook.com, Google Chat, Telegram, Google Calendar, Google Ads, Microsoft Advertising, OpenAI Ads, Google Search Console, Slack, Google Drive, Notion, HubSpot, Stripe, Aircall and many others) that puts all of them behind a single connector, so Claude, ChatGPT or any MCP client can answer "what needs my reply today?" across everything. Drafts land in the inbox that got the mail.
 
 Looking for an **IMAP MCP server** without running one yourself? Add your IMAP host and password (an app password for iCloud or Gmail) once on [fezola.com](https://fezola.com), then connect `https://api.fezola.com/mcp` with OAuth: no Docker, no local process, no credentials in your MCP client config.
 
@@ -123,6 +123,7 @@ Any other client that supports remote MCP servers with OAuth works the same way:
 - "How did my campaigns do last week across every Google Ads account? Pause the ones over budget." Changes can be checked first, and new campaigns start paused. The same goes for Microsoft Advertising (no simulation mode there) and OpenAI Ads (changes are simulated first).
 - "Find the onboarding page in my Notion workspaces."
 - "Which pages gained clicks in Search Console this month, and which queries show up in Bing?" Several accounts, one answer.
+- "Before my call, what do we know about this company in HubSpot, and what did we last email them?"
 - "Show last week's Cloudflare traffic" or "list the DNS records of my domain": Cloudflare, PostHog, DataForSEO, Brevo, ElevenLabs, Zernio (social media), Atlassian and Linear are reached through the relayed-services tools, several accounts each.
 
 ## Tools
@@ -146,7 +147,7 @@ Any other client that supports remote MCP servers with OAuth works the same way:
 | Shutterstock | `shutterstock_search_images`, `shutterstock_get_image`, `shutterstock_search_videos`, `shutterstock_get_video`, `shutterstock_search_music`, `shutterstock_account`, `shutterstock_license_image`, `shutterstock_license_video`, `shutterstock_list_licenses`, `shutterstock_download_link`, `shutterstock_list_collections`, `shutterstock_get_collection`, `shutterstock_create_collection`, `shutterstock_add_to_collection`, `shutterstock_remove_from_collection` |
 | Twilio | `twilio_list_accounts`, `twilio_list_subaccounts`, `twilio_search_operations`, `twilio_describe_operation`, `twilio_call_operation`, `twilio_explain_error_code`, `twilio_list_messages`, `twilio_get_message`, `twilio_message_stats`, `twilio_lookup_number`, `twilio_lookup_number_data`, `twilio_list_messaging_services`, `twilio_list_senders`, `twilio_list_calls`, `twilio_get_call`, `twilio_usage_and_balance`, `twilio_send_sms`, `twilio_send_whatsapp`, `twilio_make_call`, `twilio_update_messaging_service`, `twilio_update_number_webhooks`, `twilio_buy_number`, `twilio_release_number`, `twilio_cancel_scheduled_message`, `twilio_delete_message` |
 | Memory | `remember`, `recall`, `update_memory`, `forget`, `list_memories`, `list_notes`, `read_note`, `create_note`, `update_note` |
-| Relayed services (Notion, GitHub, Cloudflare, PostHog, DataForSEO, Brevo, ElevenLabs, Zernio, Atlassian, Linear) | `search_connector_tools`, `call_connector_tool` |
+| Relayed services (Slack, Notion, Google Drive, Docs, Sheets and Slides, HubSpot, Stripe, ClickUp, Atlassian, Linear, GitHub, GitLab, Vercel, Railway, Sentry, Cloudflare, PostHog, DataForSEO, Brevo, Beehiiv, Klaviyo, Triple Whale, Lifetimely, ElevenLabs, Zernio, Wispr Flow) | `search_connector_tools`, `call_connector_tool` |
 | Profile and access | `get_profile`, `update_profile`, `list_workspaces`, `list_connected_assistants`, `revoke_assistant` |
 | Plan | `get_plan`, `get_upgrade_link`, `get_billing_portal_link`, `list_invoices` |
 
@@ -191,11 +192,12 @@ Most tools only read. The ones below can send, publish, delete, spend or change 
 - [Yahoo Mail in Claude and ChatGPT](https://fezola.com/en/guides/yahoo-mail-in-claude-and-chatgpt?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp)
 - [Google Chat in Claude and ChatGPT](https://fezola.com/en/guides/google-chat-in-claude-and-chatgpt?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp)
 - [Telegram in Claude and ChatGPT](https://fezola.com/en/guides/telegram-in-claude-and-chatgpt?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp)
+- [Aircall in Claude and ChatGPT](https://fezola.com/en/guides/aircall-in-claude-and-chatgpt?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp)
 - [Is it safe to connect your email to AI?](https://fezola.com/en/guides/is-it-safe-to-connect-email-to-ai?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp)
 
 ## Security and privacy
 
-- Messages are read live when the assistant asks. Fezola does not store your emails or chats.
+- Messages are read live when the assistant asks. Fezola does not store your emails or chats, except WhatsApp Business messages, kept encrypted for 30 days.
 - Mailbox passwords and OAuth tokens are encrypted at rest and never leave the server.
 - Each access token only sees the accounts of the user who approved it. You can revoke any assistant at any time.
 - Google Chat and Telegram: the assistant reads, and sends a message or a reply only when you ask (you confirm each send in the assistant). Sending can be switched off per account in Sources to stay read-only. Telegram sends text only, in conversations the account already has.
