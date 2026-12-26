@@ -2,9 +2,9 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.fezola.app/fezola",
   "title": "Fezola",
-  "description": "Shared Memory, mail, chat, Calendar, Notion, Search Console, GitHub and ad accounts in one MCP.",
-  "version": "1.4.0",
-  "websiteUrl": "https://app.fezola.com",
+  "description": "Every account in one MCP: Gmail, Outlook, IMAP, Slack, WhatsApp, HubSpot, Notion, ads, Memory.",
+  "version": "1.6.0",
+  "websiteUrl": "https://fezola.com/en?utm_source=mcp-registry&utm_medium=directory&utm_campaign=registry-1-6-0",
   "icons": [
     {
       "src": "https://app.fezola.com/icon.png",
