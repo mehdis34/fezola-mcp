@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>All your mailboxes in Claude and ChatGPT: OVH, IONOS, Yahoo, iCloud, Outlook, Gmail or any IMAP server, several accounts at once, replies saved as drafts.</b><br>
-  One connector for every account you own, with one shared Memory for all your assistants. Beyond mail: Slack, Google Chat, Telegram, WhatsApp Business, Google Calendar, Google Drive, Notion, HubSpot, Stripe, Aircall, GitHub, Search Console, three ad platforms (Google Ads, Microsoft Advertising, OpenAI Ads) and [more connectors](https://fezola.com/en/connectors?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp), several accounts per tool, in Claude, ChatGPT, Cursor, VS Code and any MCP client.
+  One connector for every account you own, with one shared Memory for all your assistants. Beyond mail: Slack, Google Chat, Telegram, WhatsApp Business, Google Calendar, iCloud and other CalDAV calendars, Google Drive, Notion, HubSpot, Stripe, Aircall, GitHub, Search Console, three ad platforms (Google Ads, Microsoft Advertising, OpenAI Ads) and [more connectors](https://fezola.com/en/connectors?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp), several accounts per tool, in Claude, ChatGPT, Cursor, VS Code and any MCP client.
 </p>
 
 <p align="center">
@@ -29,9 +29,9 @@
 
 ---
 
-Most people have more than one inbox, and many are not Gmail: a work address at OVH, IONOS, Gandi or GoDaddy, a Yahoo, AOL or iCloud account, an Outlook.com or Hotmail, a mailbox on Fastmail, Zoho or any IMAP host. Most also have a Google Chat, a Telegram, two Google Calendars, several ad accounts (Google Ads, Microsoft Advertising, OpenAI Ads), a couple of Notion workspaces. Fezola is a **hosted remote MCP server** (email over IMAP, plus Gmail OAuth, Outlook.com, Google Chat, Telegram, Google Calendar, Google Ads, Microsoft Advertising, OpenAI Ads, Google Search Console, Slack, Google Drive, Notion, HubSpot, Stripe, Aircall and many others) that puts all of them behind a single connector, so Claude, ChatGPT or any MCP client can answer "what needs my reply today?" across everything. Drafts land in the inbox that got the mail.
+Most people have more than one inbox, and many are not Gmail: a work address at OVH, IONOS, Gandi or GoDaddy, a Yahoo, AOL or iCloud account, an Outlook.com or Hotmail, a mailbox on Fastmail, Zoho or any IMAP host. Most also have a Google Chat, a Telegram, a Google Calendar and an iCloud one, several ad accounts (Google Ads, Microsoft Advertising, OpenAI Ads), a couple of Notion workspaces. Fezola is a **hosted remote MCP server** (email over IMAP, plus Gmail OAuth, Outlook.com, Google Chat, Telegram, WhatsApp Business, Google Calendar, CalDAV calendars, Google Ads, Microsoft Advertising, OpenAI Ads, Google Search Console, Slack, Google Drive, Notion, HubSpot, Stripe, Aircall and many others) that puts all of them behind a single connector, so Claude, ChatGPT or any MCP client can answer "what needs my reply today?" across everything. Drafts land in the inbox that got the mail.
 
-Looking for an **IMAP MCP server** without running one yourself? Add your IMAP host and password (an app password for iCloud or Gmail) once on [fezola.com](https://fezola.com), then connect `https://api.fezola.com/mcp` with OAuth: no Docker, no local process, no credentials in your MCP client config.
+Looking for an **IMAP MCP server** without running one yourself? Type your address and password (an app password for iCloud or Gmail) once on [fezola.com](https://fezola.com/en/connectors/imap?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp&utm_content=readme-imap): Fezola looks up the IMAP and SMTP servers for you, and you can still enter them by hand. Then connect `https://api.fezola.com/mcp` with OAuth: no Docker, no local process, no credentials in your MCP client config.
 
 [![Fezola demo](assets/demo.jpg)](https://youtu.be/NPiCLqNoL_0)
 
@@ -60,11 +60,11 @@ Use the **Add to Claude** button above (it opens the form already filled in), or
 
 Open the [Fezola plugin page](https://chatgpt.com/plugins/plugin_asdk_app_6af19a1f74e081918140622fb847490c?utm_source=github&utm_medium=readme&utm_campaign=chatgpt-plugin) and click **Install plugin**, then sign in to Fezola. That is all. The plugin works on the Free, Go, Plus and Pro plans; on Business, Enterprise and Edu, the workspace admin decides.
 
-Prefer a manual setup? In ChatGPT, open Settings > Apps & Connectors > Advanced settings and turn on **Developer mode**. Back in Apps & Connectors, click **Create**, name it `Fezola`, paste `https://api.fezola.com/mcp` and choose **OAuth**.
+Prefer a manual setup? On ChatGPT web, open **Plugins**, select the plus button, then **Add custom MCP server**. Name it `Fezola`, paste `https://api.fezola.com/mcp`, choose **OAuth**, accept the warning and select **Create as a plugin**. This option depends on your plan and workspace: [which plan you need](https://fezola.com/en/blog/claude-chatgpt-connector-plans?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp).
 
 ### Perplexity
 
-Settings > Connectors > **+ Custom connector**, choose **Remote**, name it `Fezola`, paste the URL and choose **OAuth**. Pro and Max plans.
+Per Perplexity's help page: Plugins > **Add custom** > **Add MCP connector** > **Remote**, name it `Fezola`, paste the URL and choose **OAuth**. We have not tested Fezola in Perplexity ourselves.
 
 ### Claude Code
 
@@ -119,7 +119,9 @@ Any other client that supports remote MCP servers with OAuth works the same way:
 - "Find the OVH invoice from last month." One search over all accounts, attachments included (PDF, Word, images).
 - "Summarize the thread with Paul and draft a reply." The draft lands in the mailbox that received the email; you review and send.
 - "Archive the newsletters from this week" or "move this to Receipts."
-- "When am I free on Thursday across my two calendars?" Then create the event in the right one.
+- "When am I free on Thursday across my Google and iCloud calendars?" Then create the event in the right one.
+- "Save the PDF invoices from this thread to my Invoices folder in Drive." The original files are copied from the mailbox to Google Drive, up to 50 MB each.
+- "Which customers wrote on WhatsApp today and are still waiting for an answer?" For WhatsApp Business numbers.
 - "How did my campaigns do last week across every Google Ads account? Pause the ones over budget." Changes can be checked first, and new campaigns start paused. The same goes for Microsoft Advertising (no simulation mode there) and OpenAI Ads (changes are simulated first).
 - "Find the onboarding page in my Notion workspaces."
 - "Which pages gained clicks in Search Console this month, and which queries show up in Bing?" Several accounts, one answer.
@@ -133,10 +135,12 @@ Any other client that supports remote MCP servers with OAuth works the same way:
 | Accounts | `list_accounts`, `test_connection`, `rename_account`, `remove_account`, `get_connect_link`, `get_connection_help` |
 | Mail: read | `list_recent`, `search_messages`, `get_message`, `get_thread`, `get_attachment`, `list_folders` |
 | Mail: drafts | `create_draft`, `reply_draft`, `forward_draft`, `update_draft`, `list_drafts`, `delete_draft` |
+| Mail: save attachments | `save_attachments_to_drive` (to a Google Drive account connected to Fezola; not in the ChatGPT plugin yet) |
 | Mail: organize | `mark_as_read`, `mark_as_unread`, `flag_message`, `move_message`, `archive_message`, `trash_message`, `mark_as_spam` |
 | Google Chat | `list_chat_spaces`, `list_recent_chat`, `search_chat`, `get_chat_thread`, `send_chat_message`, `reply_chat_message` |
 | Telegram | `list_telegram_chats`, `list_recent_telegram`, `search_telegram`, `get_telegram_chat`, `send_telegram_message`, `reply_telegram_message` |
-| Google Calendar | `list_calendar_events`, `find_free_time`, `create_calendar_event`, `update_calendar_event`, `delete_calendar_event`, `respond_to_calendar_event` |
+| Calendars (Google Calendar, and CalDAV: iCloud, Fastmail, Posteo, mailbox.org, Infomaniak, Nextcloud, GMX, WEB.DE) | `list_calendar_events`, `find_free_time`, `create_calendar_event`, `update_calendar_event`, `delete_calendar_event`, `respond_to_calendar_event` |
+| WhatsApp Business | `whatsapp_list_recent`, `whatsapp_search`, `whatsapp_get_conversation`, `whatsapp_list_templates`, `whatsapp_send_message`, `whatsapp_send_template`, `whatsapp_create_template` |
 | Google Ads | `google_ads_list_accounts`, `google_ads_search`, `google_ads_campaign_performance`, `google_ads_keyword_ideas`, `google_ads_mutate`, `google_ads_set_status`, `google_ads_set_budget`, `google_ads_update_campaign`, `google_ads_set_targeting`, `google_ads_add_keywords`, `google_ads_update_keywords`, `google_ads_remove_keywords`, `google_ads_create_ad_group`, `google_ads_update_ad_group`, `google_ads_create_responsive_search_ad`, `google_ads_update_responsive_search_ad` |
 | Microsoft Advertising | `msads_list_accounts`, `msads_campaigns`, `msads_ad_groups`, `msads_ads`, `msads_keywords`, `msads_performance`, `msads_create_campaign`, `msads_update_campaign`, `msads_set_status`, `msads_set_budget`, `msads_add_keywords`, `msads_delete` |
 | OpenAI Ads | `openai_ads_list_accounts`, `openai_ads_campaigns`, `openai_ads_ad_groups`, `openai_ads_ads`, `openai_ads_insights`, `openai_ads_conversions_insights`, `openai_ads_pixels`, `openai_ads_geo_lookup`, `openai_ads_create_campaign`, `openai_ads_update_campaign`, `openai_ads_set_campaign_status` |
@@ -151,7 +155,7 @@ Any other client that supports remote MCP servers with OAuth works the same way:
 | Profile and access | `get_profile`, `update_profile`, `list_workspaces`, `list_connected_assistants`, `revoke_assistant` |
 | Plan | `get_plan`, `get_upgrade_link`, `get_billing_portal_link`, `list_invoices` |
 
-In Claude, the Aircall, Search Console, Bing Webmaster Tools, Pexels, Shutterstock and Twilio tools are called through `call_connector_tool`; ChatGPT lists them one by one.
+In Claude, the Aircall, Search Console, Bing Webmaster Tools, Pexels, Shutterstock, Twilio and WhatsApp tools are called through `call_connector_tool`; ChatGPT lists them one by one.
 
 In beta: Meta Ads and custom MCP servers (any remote MCP server you add yourself). New tools appear without reconnecting Fezola in Claude or ChatGPT.
 
@@ -168,7 +172,9 @@ Most tools only read. The ones below can send, publish, delete, spend or change 
 | Organizing email (`move_message`, `archive_message`, `trash_message`, `mark_as_spam`, `mark_as_read`, `mark_as_unread`, `flag_message`) | Moves an email to another folder, the archive, the trash or spam, or marks it read, unread or flagged. Nothing is deleted for good: an email in the trash can be moved back until the trash is emptied. | On | Moving, archiving, trash and spam are marked destructive: your assistant asks you to confirm. Read, unread and flag are not. | Choose tools: untick email. |
 | Google Chat (`send_chat_message`, `reply_chat_message`) | Posts a message or a thread reply as you, with files up to 700 KB each. It is sent right away: Google Chat has no drafts. | On | Marked destructive: your assistant asks you to confirm. A retry with the same request id is posted only once. | Sources, the Google Chat account menu: **Turn off sending**. Reading keeps working. |
 | Telegram (`send_telegram_message`, `reply_telegram_message`) | Sends a text message or a reply as you, only in a conversation you already have. It is sent right away, never retried, and limited to 20 messages a minute and 200 a day per account. | On | Marked destructive: your assistant asks you to confirm, and must name the conversation. | Sources, the Telegram account menu: **Turn off sending**. Reading keeps working. |
-| Calendar (`create_calendar_event`, `update_calendar_event`, `delete_calendar_event`, `respond_to_calendar_event`) | Creates, changes or deletes events, and accepts, declines or answers maybe to invitations. Guests are told only if you ask. A deleted event stays in Google Calendar's trash for 30 days. | On | Changing, deleting and answering are marked destructive: your assistant asks you to confirm. Creating is not. | Choose tools: untick Google Calendar. |
+| WhatsApp Business (`whatsapp_send_message`, `whatsapp_send_template`, `whatsapp_create_template`) | Sends a text message or an approved template from your WhatsApp Business number, right away. Free text works only within 24 hours after the contact's last message. Creating a template submits it to Meta's review. Meta may bill messages to your WhatsApp Business account. Limited to 20 messages a minute and 500 a day per number. | On | Sending is marked destructive: your assistant asks you to confirm. In Claude the tools run through `call_connector_tool`, also marked destructive. | Sources, the WhatsApp number: turn off sending. Reading keeps working. |
+| Saving attachments (`save_attachments_to_drive`) | Copies email attachments to your Google Drive as the original files. An existing file is never replaced, and the emails are not changed. | On once you connect Google Drive | Marked destructive: your assistant asks you to confirm. | Remove the Google Drive account, or untick Google Drive in Choose tools. |
+| Calendar (`create_calendar_event`, `update_calendar_event`, `delete_calendar_event`, `respond_to_calendar_event`) | Creates, changes or deletes events, and accepts, declines or answers maybe to invitations. Guests are told only if you ask. In Google Calendar, a deleted event stays in the trash for 30 days. | On | Changing, deleting and answering are marked destructive: your assistant asks you to confirm. Creating is not. | Choose tools: untick Google Calendar. |
 | Google Drive, Docs, Sheets and Slides (through `call_connector_tool`) | Creates, edits, copies and shares files, and moves them to the trash. No tool deletes a file for good. | On once you connect the account | Every tool that is not on Fezola's read-only list is marked destructive: your assistant asks you to confirm. | Choose tools: untick the service, or remove the account. |
 | Google Ads | Changes campaigns, budgets, targeting, keywords, ads and ad groups, and enables, pauses or removes them. A higher budget can spend more real money. | On | Every change is marked destructive: your assistant asks you to confirm. Creating an ad or ad group is not, and both start paused. `validateOnly` lets Google check a change without applying it. | Choose tools: untick Google Ads. |
 | Microsoft Advertising | Creates and changes campaigns, budgets and status, adds keywords, and deletes campaigns, ad groups, ads or keywords (a deletion cannot be undone). There is no simulation mode. | On | Changes, status, budgets and deletions are marked destructive: your assistant asks you to confirm. Creating a campaign or adding keywords is not; new campaigns start paused. | Choose tools: untick Microsoft Advertising. |
@@ -192,12 +198,15 @@ Most tools only read. The ones below can send, publish, delete, spend or change 
 - [Yahoo Mail in Claude and ChatGPT](https://fezola.com/en/guides/yahoo-mail-in-claude-and-chatgpt?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp)
 - [Google Chat in Claude and ChatGPT](https://fezola.com/en/guides/google-chat-in-claude-and-chatgpt?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp)
 - [Telegram in Claude and ChatGPT](https://fezola.com/en/guides/telegram-in-claude-and-chatgpt?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp)
+- [iCloud and other CalDAV calendars in Claude and ChatGPT](https://fezola.com/en/connectors/caldav?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp)
+- [Save email attachments to Google Drive](https://fezola.com/en/blog/save-email-attachments-to-google-drive?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp)
+- [Connect a business email on your own domain](https://fezola.com/en/blog/connect-custom-domain-email-to-chatgpt?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp)
 - [Aircall in Claude and ChatGPT](https://fezola.com/en/guides/aircall-in-claude-and-chatgpt?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp)
 - [Is it safe to connect your email to AI?](https://fezola.com/en/guides/is-it-safe-to-connect-email-to-ai?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp)
 
 ## Security and privacy
 
-- Messages are read live when the assistant asks. Fezola does not store your emails or chats, except WhatsApp Business messages, kept encrypted for 30 days.
+- Messages are read live when the assistant asks. Fezola keeps no copy of your mailbox. Two exceptions: WhatsApp Business messages, kept encrypted for 30 days, and Memory, which can save useful facts from what your assistants read (you can turn off its automatic enrichment and delete any note).
 - Mailbox passwords and OAuth tokens are encrypted at rest and never leave the server.
 - Each access token only sees the accounts of the user who approved it. You can revoke any assistant at any time.
 - Google Chat and Telegram: the assistant reads, and sends a message or a reply only when you ask (you confirm each send in the assistant). Sending can be switched off per account in Sources to stay read-only. Telegram sends text only, in conversations the account already has.
