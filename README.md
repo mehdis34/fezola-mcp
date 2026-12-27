@@ -135,7 +135,7 @@ Any other client that supports remote MCP servers with OAuth works the same way:
 | Accounts | `list_accounts`, `test_connection`, `rename_account`, `remove_account`, `get_connect_link`, `get_connection_help` |
 | Mail: read | `list_recent`, `search_messages`, `get_message`, `get_thread`, `get_attachment`, `list_folders` |
 | Mail: drafts | `create_draft`, `reply_draft`, `forward_draft`, `update_draft`, `list_drafts`, `delete_draft` |
-| Mail: save attachments | `save_attachments_to_drive` (to a Google Drive account connected to Fezola; not in the ChatGPT plugin yet) |
+| Mail: save attachments | `save_attachments_to_drive` (to a Google Drive account connected to Fezola; up to 50 MB per file) |
 | Mail: organize | `mark_as_read`, `mark_as_unread`, `flag_message`, `move_message`, `archive_message`, `trash_message`, `mark_as_spam` |
 | Google Chat | `list_chat_spaces`, `list_recent_chat`, `search_chat`, `get_chat_thread`, `send_chat_message`, `reply_chat_message` |
 | Telegram | `list_telegram_chats`, `list_recent_telegram`, `search_telegram`, `get_telegram_chat`, `send_telegram_message`, `reply_telegram_message` |
