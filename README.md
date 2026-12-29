@@ -154,6 +154,7 @@ Any other client that supports remote MCP servers with OAuth works the same way:
 | Relayed services (Slack, Notion, Google Drive, Docs, Sheets and Slides, HubSpot, Stripe, ClickUp, Atlassian, Linear, GitHub, GitLab, Vercel, Railway, Sentry, Cloudflare, PostHog, DataForSEO, Brevo, Beehiiv, Klaviyo, Triple Whale, Lifetimely, ElevenLabs, Zernio, Wispr Flow) | `search_connector_tools`, `call_connector_tool` |
 | Profile and access | `get_profile`, `update_profile`, `list_workspaces`, `list_connected_assistants`, `revoke_assistant` |
 | Plan | `get_plan`, `get_upgrade_link`, `get_billing_portal_link`, `list_invoices` |
+| Help and requests (not in the ChatGPT plugin) | `report_to_fezola`, `request_connector`, `list_my_requests` |
 
 In Claude, the Aircall, Search Console, Bing Webmaster Tools, Pexels, Shutterstock, Twilio and WhatsApp tools are called through `call_connector_tool`; ChatGPT lists them one by one.
 
@@ -226,6 +227,8 @@ Most tools only read. The ones below can send, publish, delete, spend or change 
 
 ## Support
 
+- In the [Fezola app](https://app.fezola.com/?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp): account menu, **Help and requests**. Report a problem, request a connector, ask a question or suggest an idea, then follow its status.
+- From your assistant (not in ChatGPT): "Report this problem to Fezola". You see the exact text first, and it is sent once you agree.
 - Email: [support@fezola.com](mailto:support@fezola.com)
 - Issues and feature requests: [open an issue](../../issues) in this repository. Which tool should come next?
 
