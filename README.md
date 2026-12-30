@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>All your mailboxes in Claude and ChatGPT: OVH, IONOS, Yahoo, iCloud, Outlook, Gmail or any IMAP server, several accounts at once, replies saved as drafts.</b><br>
-  One connector for every account you own, with one shared Memory for all your assistants. Beyond mail: Slack, Google Chat, Telegram, WhatsApp Business, Google Calendar, iCloud and other CalDAV calendars, Google Drive, Notion, HubSpot, Stripe, Aircall, GitHub, Search Console, three ad platforms (Google Ads, Microsoft Advertising, OpenAI Ads) and [more connectors](https://fezola.com/en/connectors?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp), several accounts per tool, in Claude, ChatGPT, Cursor, VS Code and any MCP client.
+  One connector for every account you own, with one shared Memory for all your assistants. Beyond mail: Slack, Google Chat, Telegram, WhatsApp Business, Google Calendar, iCloud and other CalDAV calendars, Google Drive, Notion, HubSpot, Stripe, Aircall, GitHub, Search Console, three ad platforms (Google Ads, Microsoft Advertising, OpenAI Ads) and [more connectors](https://fezola.com/en/connectors?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp), several accounts per tool, in Claude, ChatGPT, Grok Build (formerly Cursor), VS Code and any MCP client.
 </p>
 
 <p align="center">
@@ -87,9 +87,9 @@ gemini extensions install https://github.com/mehdis34/fezola-mcp
 
 Then run `/mcp auth fezola` to sign in.
 
-### Cursor
+### Grok Build (formerly Cursor)
 
-Use the **Add to Cursor** button above, or add it to `~/.cursor/mcp.json`:
+Use the **Add to Cursor** button above, or add it to `~/.cursor/mcp.json` (Grok Build still reads this file):
 
 ```json
 {
@@ -99,17 +99,32 @@ Use the **Add to Cursor** button above, or add it to `~/.cursor/mcp.json`:
 }
 ```
 
+In the Grok Build terminal:
+
+```bash
+grok mcp add --transport http fezola https://api.fezola.com/mcp
+```
+
 ### VS Code
 
-Use the **Install in VS Code** button above, or add it to `.vscode/mcp.json`:
+Use the **Install in VS Code** button above, or add it to `~/.copilot/mcp-config.json`:
 
 ```json
 {
-  "servers": {
-    "fezola": { "type": "http", "url": "https://api.fezola.com/mcp" }
+  "mcpServers": {
+    "fezola": { "type": "http", "url": "https://api.fezola.com/mcp", "tools": ["*"] }
   }
 }
 ```
+
+### Codex
+
+```bash
+codex mcp add fezola --url https://api.fezola.com/mcp
+codex mcp login fezola
+```
+
+Devin Desktop (formerly Windsurf) and more detail: [email in Grok Build, VS Code, Devin Desktop and Codex](https://fezola.com/en/blog/email-in-cursor-vscode-codex?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp).
 
 Any other client that supports remote MCP servers with OAuth works the same way: give it the URL and follow the sign-in.
 
