@@ -219,6 +219,16 @@ Most tools only read. The ones below can send, publish, delete, spend or change 
 - [Connect a business email on your own domain](https://fezola.com/en/blog/connect-custom-domain-email-to-chatgpt?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp)
 - [Aircall in Claude and ChatGPT](https://fezola.com/en/guides/aircall-in-claude-and-chatgpt?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp)
 - [Is it safe to connect your email to AI?](https://fezola.com/en/guides/is-it-safe-to-connect-email-to-ai?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp)
+- [Claude connectors vs MCP: which one to pick](https://fezola.com/en/blog/claude-connectors-vs-mcp?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp)
+- [Send email from Claude and ChatGPT over SMTP](https://fezola.com/en/blog/smtp-mcp-server?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp)
+- [Connect n8n to Fezola's MCP server](https://fezola.com/en/guides/n8n-mcp-client?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp)
+- [Instagram MCP servers compared](https://fezola.com/en/blog/instagram-mcp-server?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp)
+
+Mailbox settings and fixes:
+
+- [IMAP authentication failed, but the password is right](https://fezola.com/en/blog/imap-authentication-failed-correct-password?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp)
+- [You receive email but cannot send](https://fezola.com/en/blog/emails-not-sending-smtp?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp)
+- [Titan Mail settings (IMAP and SMTP)](https://fezola.com/en/blog/titan-mail-in-claude-and-chatgpt?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp)
 
 ## Security and privacy
 
