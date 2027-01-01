@@ -26,7 +26,7 @@ Fezola ist ein gehosteter MCP-Server. Sie verbinden Ihre Postfächer einmal und 
 
 1. [Konto erstellen](https://fezola.com/de?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp&utm_content=readme-de), dann unter „Quellen“ das Postfach mit Adresse und Passwort hinzufügen. Fezola sucht die Server selbst.
 2. Fezola zum Assistenten hinzufügen:
-   - **Claude**: [dieses Formular öffnen](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Fezola&connectorUrl=https%3A%2F%2Fapi.fezola.com%2Fmcp) oder unter „Plugins“ (früher „Anpassen“) einen benutzerdefinierten Connector mit dem Namen `Fezola` und der Adresse `https://api.fezola.com/mcp` hinzufügen.
+   - **Claude**: [dieses Formular öffnen](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Fezola&connectorUrl=https%3A%2F%2Fapi.fezola.com%2Fmcp) oder unter „Plugins“ (früher „Anpassen“) auf „Hinzufügen“, dann „Benutzerdefinierten Connector hinzufügen“ klicken: Name `Fezola`, Adresse `https://api.fezola.com/mcp`.
    - **ChatGPT**: das [Fezola-Plugin](https://chatgpt.com/plugins/plugin_asdk_app_6af19a1f74e081918140622fb847490c?utm_source=github&utm_medium=readme&utm_campaign=chatgpt-plugin) installieren, bei Fezola anmelden und `@Fezola` in den Chat schreiben.
    - **Claude Code**: `claude mcp add --transport http fezola https://api.fezola.com/mcp`
    - **Andere Assistenten mit MCP und OAuth**: dieselbe Adresse verwenden.
@@ -61,7 +61,7 @@ Ihr Anbieter fehlt? [Über 75 Anbieter nach Land](https://fezola.com/de/blog/ema
 
 ## Sicherheit
 
-- Fezola legt standardmäßig Entwürfe an. Gesendet wird nur, wenn Sie das Senden für ein Postfach einschalten.
+- Fezola legt standardmäßig Entwürfe an. E-Mails sendet Fezola nur, wenn Sie das direkte Senden für ein Postfach erlauben.
 - E-Mails werden live gelesen, Fezola behält keine Kopie Ihres Postfachs. Das Gedächtnis kann nützliche Informationen aus gelesenen Inhalten speichern. Das können Sie abschalten.
 - Passwörter werden verschlüsselt gespeichert. Ihr Assistent sieht sie nie.
 

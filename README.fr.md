@@ -26,7 +26,7 @@ Fezola est un serveur MCP hébergé. Vous connectez vos adresses une fois, puis 
 
 1. [Créez un compte](https://fezola.com/fr?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp&utm_content=readme-fr), puis ajoutez votre adresse et son mot de passe dans « Sources ». Fezola cherche les serveurs tout seul.
 2. Ajoutez Fezola à votre assistant :
-   - **Claude** : [ouvrez ce formulaire](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Fezola&connectorUrl=https%3A%2F%2Fapi.fezola.com%2Fmcp), ou ajoutez dans « Plugins » (anciennement « Personnaliser ») un connecteur personnalisé nommé `Fezola`, avec l'adresse `https://api.fezola.com/mcp`.
+   - **Claude** : [ouvrez ce formulaire](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Fezola&connectorUrl=https%3A%2F%2Fapi.fezola.com%2Fmcp), ou allez dans « Plugins » (anciennement « Personnaliser »), « Ajouter », puis « Ajouter un connecteur personnalisé » : nom `Fezola`, adresse `https://api.fezola.com/mcp`.
    - **ChatGPT** : installez le [plugin Fezola](https://chatgpt.com/plugins/plugin_asdk_app_6af19a1f74e081918140622fb847490c?utm_source=github&utm_medium=readme&utm_campaign=chatgpt-plugin), connectez-vous à Fezola, puis tapez `@Fezola` dans la conversation.
    - **Claude Code** : `claude mcp add --transport http fezola https://api.fezola.com/mcp`
    - **Autres assistants compatibles MCP et OAuth** : utilisez la même adresse.
@@ -46,7 +46,7 @@ Réception (IMAP) toujours sur le port 993, en SSL/TLS. Le port 465 utilise SSL/
 | [OVHcloud MX Plan](https://fezola.com/fr/blog/ovh-mail-in-claude-and-chatgpt?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp&utm_content=readme-fr) | `ssl0.ovh.net` | `ssl0.ovh.net`, 465 | mot de passe de l'adresse |
 | [Gandi](https://fezola.com/fr/blog/gandi-mail-in-claude-and-chatgpt?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp&utm_content=readme-fr) | `mail.gandi.net` | `mail.gandi.net`, 465 | mot de passe de l'adresse |
 | [IONOS (France)](https://fezola.com/fr/blog/ionos-mail-in-claude-and-chatgpt?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp&utm_content=readme-fr) | `imap.ionos.fr` | `smtp.ionos.fr`, 465 | mot de passe de l'adresse |
-| [Infomaniak](https://fezola.com/fr/blog/infomaniak-mail-in-claude-and-chatgpt?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp&utm_content=readme-fr) | `mail.infomaniak.com` | `mail.infomaniak.com`, 587 | mot de passe d'appareil |
+| [Infomaniak](https://fezola.com/fr/blog/infomaniak-mail-in-claude-and-chatgpt?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp&utm_content=readme-fr) | `mail.infomaniak.com` | `mail.infomaniak.com`, 587 ou 465 | mot de passe d'appareil |
 
 Votre fournisseur n'y est pas ? [Plus de 75 fournisseurs, par pays](https://fezola.com/fr/blog/email-imap-settings-by-country?utm_source=github&utm_medium=readme&utm_campaign=fezola-mcp&utm_content=readme-fr).
 
@@ -59,7 +59,7 @@ Votre fournisseur n'y est pas ? [Plus de 75 fournisseurs, par pays](https://fez
 
 ## Sécurité
 
-- Fezola crée des brouillons par défaut. L'envoi ne marche que si vous l'activez pour une adresse.
+- Fezola crée des brouillons par défaut. L'envoi direct de mails ne marche que si vous l'autorisez pour une adresse.
 - Les mails sont lus en direct, sans copie de votre messagerie. La Mémoire peut garder des informations utiles tirées de ce qui est lu : vous pouvez couper cet ajout automatique.
 - Les mots de passe sont chiffrés avant d'être enregistrés. Votre assistant ne les voit jamais.
 
