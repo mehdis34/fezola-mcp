@@ -18,6 +18,10 @@
 </p>
 
 <p align="center">
+  <b>English</b> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a>
+</p>
+
+<p align="center">
   <a href="https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Fezola&connectorUrl=https%3A%2F%2Fapi.fezola.com%2Fmcp"><img alt="Add to Claude" src="https://img.shields.io/badge/Add_to-Claude-D97757?style=for-the-badge"></a>
   <a href="https://cursor.com/en/install-mcp?name=fezola&config=eyJ1cmwiOiJodHRwczovL2FwaS5mZXpvbGEuY29tL21jcCJ9"><img alt="Add to Cursor" src="https://cursor.com/deeplink/mcp-install-dark.svg" height="28"></a>
   <a href="https://insiders.vscode.dev/redirect/mcp/install?name=fezola&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A//api.fezola.com/mcp%22%7D"><img alt="Install in VS Code" src="https://img.shields.io/badge/Install_in-VS_Code-0098FF?style=for-the-badge&logo=visualstudiocode&logoColor=white"></a>
@@ -54,7 +58,7 @@ First [create a free account](https://fezola.com/en/lp/multiple-mailboxes?utm_so
 
 ### Claude (claude.ai, Desktop, mobile)
 
-Use the **Add to Claude** button above (it opens the form already filled in), or go to Settings > Connectors > **Add custom connector**, name it `Fezola`, paste `https://api.fezola.com/mcp`, then sign in.
+Use the **Add to Claude** button above (it opens the form already filled in), or go to **Plugins** (formerly Customize) > **Add** > **Add custom connector**, name it `Fezola`, paste `https://api.fezola.com/mcp`, then sign in.
 
 ### ChatGPT
 
@@ -183,7 +187,7 @@ Most tools only read. The ones below can send, publish, delete, spend or change 
 
 | Family | What it does | Default | Confirmation | How to turn it off |
 |---|---|---|---|---|
-| Sending email (`send_message`) | Sends an email right away from one of your mailboxes. It cannot be recalled. | **Off.** The tool does not exist until you allow direct sending on a mailbox. | Marked destructive: your assistant asks you to confirm each send. | Sources, the mailbox menu: **Turn off direct sending**. Fezola then only writes drafts. |
+| Sending email (`send_message`) | Sends an email right away from one of your mailboxes. It cannot be recalled. | **Off.** Until you allow direct sending on a mailbox, Fezola refuses to send from it. | Marked destructive: your assistant asks you to confirm each send. | Sources, the mailbox menu: **Turn off direct sending**. Fezola then only writes drafts. |
 | Drafts (`create_draft`, `reply_draft`, `forward_draft`, `update_draft`, `delete_draft`) | Writes, changes or deletes a draft in your Drafts folder. Nothing is sent. A deleted draft cannot be restored; received emails are never deleted. | On | Changing and deleting a draft are marked destructive: your assistant asks you to confirm. Creating one is not. | Choose tools: untick email (this hides every email tool). |
 | Organizing email (`move_message`, `archive_message`, `trash_message`, `mark_as_spam`, `mark_as_read`, `mark_as_unread`, `flag_message`) | Moves an email to another folder, the archive, the trash or spam, or marks it read, unread or flagged. Nothing is deleted for good: an email in the trash can be moved back until the trash is emptied. | On | Moving, archiving, trash and spam are marked destructive: your assistant asks you to confirm. Read, unread and flag are not. | Choose tools: untick email. |
 | Google Chat (`send_chat_message`, `reply_chat_message`) | Posts a message or a thread reply as you, with files up to 700 KB each. It is sent right away: Google Chat has no drafts. | On | Marked destructive: your assistant asks you to confirm. A retry with the same request id is posted only once. | Sources, the Google Chat account menu: **Turn off sending**. Reading keeps working. |
